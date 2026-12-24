@@ -10,6 +10,14 @@
 
 A clean A4 resume for MBA graduates and management consultants applying to strategy, consulting, finance and general management roles. A navy bar with white serif capitals opens each section, education sits in a ruled table, and every role shows the organisation in small capitals with dates on the right. Single column, square bullets, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A clean A4 resume for MBA graduates and management consultants applying to strategy, consulting, finance and general management roles.
+
+## Keywords
+
+Charter resume template, Charter resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
